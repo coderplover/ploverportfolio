@@ -51,7 +51,7 @@ export default function About() {
               <h1 className="text-xl">About</h1>
             </div>
             <p className="text-sm text-zinc-300 font-light">
-              Hello! I'm 18 years old and have been immersed in software and
+              Hello! I'm 19 years old and have been immersed in software and
               design for the past 4 years. My journey began with HTML, CSS, and
               Python. I developed Discord bots using Python's PyCord library and
               built various websites with Flask. I also worked on web projects
