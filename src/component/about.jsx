@@ -20,7 +20,7 @@ import {
 } from "@fortawesome/free-solid-svg-icons";
 
 export default function About() {
-  const Plover = "plover.png";
+  const Plover = "ardabaygin.jpg";
   return (
     <>
       <motion.div className="inline-flex flex-col gap-5 select-none sm:flex-row">
